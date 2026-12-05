@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636861136425",
+    "project_id": "absensiapp-42c9a",
+    "storage_bucket": "absensiapp-42c9a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636861136425:android:aa9a5e3e8a2b3e82bb2638",
+        "android_client_info": {
+          "package_name": "com.namaanda.absensi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwgxqKwD-9nw7awxaDyubsXkLtx72QR3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
